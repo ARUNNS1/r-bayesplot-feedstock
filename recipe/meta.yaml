@@ -3,7 +3,7 @@
 
 package:
   name: r-bayesplot
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 114a99322fea66e3db911a3ea9d9272ad8aa7d247991c8fe5d4fb6aa2629479c
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
